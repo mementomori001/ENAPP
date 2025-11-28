@@ -1,4 +1,4 @@
-// 【単語データ】最上級を削除しました。
+// 【単語データ】
 const wordData = {
     '初級': [
         // --- 既存の150題 (1〜150) ---
@@ -38,7 +38,7 @@ const wordData = {
         { word: 'previous', meaning: '以前の', pronunciation: '/ˈpriːviəs/', example: 'The previous owner of this car was a doctor.' },
         { word: 'crucial', meaning: '極めて重要な', pronunciation: '/ˈkruːʃl/', example: 'Timing is crucial for this operation.' },
         { word: 'flexible', meaning: '柔軟な', pronunciation: '/ˈfleksəbl/', example: 'The schedule is flexible, so we can adjust it.' },
-        { word: 'essential', meaning: '不可欠な', pronunciation: '/ɪˈsenʃl/', example: 'Water is essential for life.' },
+        { word: 'essential', meaning: '不可欠な', pronunciation: '/ɪnˈsenʃl/', example: 'Water is essential for life.' },
         { word: 'diverse', meaning: '多様な', pronunciation: '/daɪˈvɜːrs/', example: 'The city has a diverse population.' },
         { word: 'efficient', meaning: '効率的な', pronunciation: '/ɪˈfɪʃnt/', example: 'The new system is more efficient than the old one.' },
         { word: 'specific', meaning: '具体的な', pronunciation: '/spəˈsɪfɪk/', example: 'Can you give me a specific example?' },
@@ -134,7 +134,7 @@ const wordData = {
         { word: 'allocate', meaning: '割り当てる', pronunciation: '/ˈæləkeɪt/', example: 'The budget was allocated to different departments.' },
         { word: 'cease', meaning: 'やめる、終わる', pronunciation: '/siːs/', example: 'The company decided to cease operations immediately.' },
         { word: 'consult', meaning: '相談する', pronunciation: '/kənˈsʌlt/', example: 'You should consult a doctor about your symptoms.' },
-        { word: 'dispute', meaning: '論争、異議を唱える', pronunciation: '/dɪˈspjuːt/', example: 'The dispute was finally settled in court.' },
+        { word: 'dispute', meaning: '論争、異議を唱える', pronunciation: '/dɪˈspjʊt/', example: 'The dispute was finally settled in court.' },
         { word: 'expand', meaning: '拡大する', pronunciation: '/ɪkˈspænd/', example: 'The business plans to expand into Europe.' },
         { word: 'integrate', meaning: '統合する', pronunciation: '/ˈɪntɪɡreɪt/', example: 'Integrate the new system with the existing software.' },
         { word: 'mediate', meaning: '仲介する', pronunciation: '/ˈmiːdieɪt/', example: 'The UN was asked to mediate the peace talks.' },
@@ -171,8 +171,6 @@ const wordData = {
         { word: 'index', meaning: '指標、索引', pronunciation: '/ˈɪndeks/', example: 'The stock market index rose sharply.' },
         { word: 'integral', meaning: '不可欠な', pronunciation: '/ˈɪntɪɡrəl/', example: 'Communication is an integral part of the job.' },
         { word: 'neutral', meaning: '中立の', pronunciation: '/ˈnuːtrəl/', example: 'He decided to remain neutral in the argument.' },
-        
-        // --- 追加の50題 (151〜200) ---
         { word: 'depict', meaning: '描く、描写する', pronunciation: '/dɪˈpɪkt/', example: 'The painting depicts a scene from ancient mythology.' },
         { word: 'exploit', meaning: '活用する、搾取する', pronunciation: '/ɪkˈsplɔɪt/', example: 'We should exploit new technologies to improve efficiency.' },
         { word: 'inhibit', meaning: '抑制する、妨げる', pronunciation: '/ɪnˈhɪbɪt/', example: 'Fear of failure can inhibit creativity.' },
@@ -190,7 +188,7 @@ const wordData = {
         { word: 'discipline', meaning: '規律、分野', pronunciation: '/ˈdɪsəplɪn/', example: 'She showed great discipline in her training.' },
         { word: 'entity', meaning: '実体、存在', pronunciation: '/ˈentəti/', example: 'The company operates as a separate legal entity.' },
         { word: 'hypothesis', meaning: '仮説', pronunciation: '/haɪˈpɑːθəsɪs/', example: 'The experiment failed to prove the hypothesis.' },
-        { word: 'ideology', meaning: 'イデオロギー、思想', pronunciation: '/ˌaɪdiˈɑːlədʒi/', example: 'The organization is guided by a core ideology.' },
+        { word: 'ideology', meaning: 'イデオロギー、思想', pronunciation: '/ˌaɪdiˈɑːlədʒi/', example: 'The two countries have different political ideologies.' },
         { word: 'implication', meaning: '影響、含意', pronunciation: '/ˌɪmplɪˈkeɪʃn/', example: 'What are the ethical implications of this discovery?' },
         { word: 'precedent', meaning: '前例', pronunciation: '/ˈpresɪdənt/', example: 'This decision sets a new legal precedent.' },
         { word: 'sequence', meaning: '順序、連続', pronunciation: '/ˈsiːkwəns/', example: 'The code must be executed in a specific sequence.' },
@@ -224,7 +222,6 @@ const wordData = {
         { word: 'replicate', meaning: '複製する、再現する', pronunciation: '/ˈreplɪkeɪt/', example: 'The experiment is difficult to replicate in different labs.' }
     ],
     '中級': [
-        // --- 既存の7題 (1〜7) ---
         { word: 'alleviate', meaning: '軽減する', pronunciation: '/əˈliːvieɪt/', example: 'The medicine helped to alleviate the pain.' },
         { word: 'scrutinize', meaning: '綿密に調べる', pronunciation: '/ˈskruːtənaɪz/', example: 'The accountant will scrutinize the records.' },
         { word: 'paradox', meaning: '逆説、矛盾', pronunciation: '/ˈpærədɑːks/', example: 'It is a strange paradox that the best solution is often the simplest.' },
@@ -232,8 +229,6 @@ const wordData = {
         { word: 'arbitrary', meaning: '任意の、独断的な', pronunciation: '/ˈɑːrbɪtreri/', example: 'The choice of color was purely arbitrary.' },
         { word: 'exacerbate', meaning: '悪化させる', pronunciation: '/ɪɡˈzæsərbeɪt/', example: 'The noise will only exacerbate the headache.' },
         { word: 'transient', meaning: '一時的な', pronunciation: '/ˈtrænziənt/', example: 'The fog was merely a transient phenomenon.' },
-
-        // --- 追加の93題 (8〜100) ---
         { word: 'adhere', meaning: '固守する、くっつく', pronunciation: '/ədˈhɪər/', example: 'All staff must strictly adhere to the company policy.' },
         { word: 'conceive', meaning: '思いつく、想像する', pronunciation: '/kənˈsiːv/', example: 'She conceived a brilliant plan for the marketing campaign.' },
         { word: 'concurrent', meaning: '同時に起こる', pronunciation: '/kənˈkɜːrənt/', example: 'The speaker will address two concurrent issues.' },
@@ -344,14 +339,11 @@ const wordData = {
         { word: 'ubiquitous', meaning: 'どこにでもある', pronunciation: '/juːˈbɪkwɪtəs/', example: 'Smartphones have become ubiquitous in modern society.' }
     ],
     '上級': [
-        // --- 既存の5題 (1〜5) ---
         { word: 'perplex', meaning: '困惑させる', pronunciation: '/pərˈpleks/', example: 'The sudden change in policy perplexed everyone.' },
         { word: 'ubiquitous', meaning: 'どこにでもある', pronunciation: '/juːˈbɪkwɪtəs/', example: 'In the modern age, digital devices have become ubiquitous.' },
         { word: 'meticulous', meaning: '細心の注意を払った', pronunciation: '/məˈtɪkjələs/', example: 'The scientist was meticulous in recording the data.' },
         { word: 'tacit', meaning: '暗黙の', pronunciation: '/ˈtæsɪt/', example: 'There was a tacit agreement to not discuss the incident.' },
         { word: 'recalcitrant', meaning: '強情な、反抗的な', pronunciation: '/rɪˈkælsɪtrənt/', example: 'The recalcitrant student refused to follow the rules.' },
-        
-        // --- 追加の50題 (6〜55) ---
         { word: 'acumen', meaning: '洞察力、鋭さ', pronunciation: '/ˈækjʊmən/', example: 'Her business acumen helped the company succeed.' },
         { word: 'belligerent', meaning: '好戦的な', pronunciation: '/bəˈlɪdʒərənt/', example: 'The politician took a belligerent stance on foreign policy.' },
         { word: 'capricious', meaning: '気まぐれな', pronunciation: '/kəˈprɪʃəs/', example: 'The weather in the mountains is notoriously capricious.' },
@@ -405,7 +397,8 @@ const wordData = {
     ]
 };
 
-// DOM要素の取得
+// DOM要素の取得（省略）...
+
 const wordDisplay = document.getElementById('wordDisplay');
 const pronunciationDisplay = document.getElementById('pronunciationDisplay');
 const meaningDisplay = document.getElementById('meaningDisplay');
@@ -440,7 +433,7 @@ const allWordsListContainer = document.getElementById('allWordsListContainer');
 const allWordsSearchInput = document.getElementById('allWordsSearchInput');
 
 
-// アプリケーションの状態管理
+// アプリケーションの状態管理（省略）...
 let currentLevel = '初級';
 let currentWordIndex = 0;
 let currentWordList = [];
@@ -448,17 +441,42 @@ let currentIndexInSet = 0;
 let allWordsForLevel = [];
 let reviewList = loadReviewList();
 let isReviewMode = false;
-let currentAllWordsLevel = '初級'; // 全単語リスト用の現在選択中のレベル
+let currentAllWordsLevel = '初級';
 
-// Web Speech APIの初期化
+// **Web Speech APIの初期化ロジックを修正**
 const synth = window.speechSynthesis;
-let usEnglishVoice = null;
-synth.onvoiceschanged = () => {
+let preferredEnglishVoice = null; // 優先する英語の音声オブジェクト
+
+function initializeSpeechSynthesis() {
     const voices = synth.getVoices();
-    usEnglishVoice = voices.find(voice => voice.lang.includes('en-US')) || 
-                     voices.find(voice => voice.lang.includes('en-GB')) || 
-                     voices[0];
-};
+    
+    // 1. Google Chromeの標準音声を探す (Apple製品以外で高品質)
+    preferredEnglishVoice = voices.find(voice => 
+        voice.lang.includes('en-US') && (voice.name.includes('Google') || voice.name.includes('Chrome'))
+    );
+    
+    // 2. Googleが見つからなければ、Appleの最も自然な声を探す (Apple製品での改善)
+    if (!preferredEnglishVoice) {
+         preferredEnglishVoice = voices.find(voice => 
+            voice.lang.includes('en-US') && (voice.name.includes('Samantha') || voice.name.includes('Alex'))
+        );
+    }
+
+    // 3. それも見つからなければ、一般的なen-US/en-GBの声、または最初の一つを使用
+    if (!preferredEnglishVoice) {
+        preferredEnglishVoice = voices.find(voice => voice.lang.includes('en-US')) || 
+                                voices.find(voice => voice.lang.includes('en-GB')) || 
+                                voices[0];
+    }
+}
+
+// 音声リストは非同期で読み込まれるため、イベントリスナーを設定
+if (synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = initializeSpeechSynthesis;
+}
+// ページロード時にも一度試行
+initializeSpeechSynthesis();
+
 
 // --- データの準備と初期化 ---
 
@@ -825,21 +843,7 @@ function moveToNextWord() {
     }
 }
 
-toggleReviewModeBtn.addEventListener('click', () => {
-    isReviewMode = !isReviewMode;
-    toggleReviewModeBtn.classList.toggle('review-active', isReviewMode);
-    
-    if (isReviewMode) {
-        levelButtons.forEach(btn => btn.classList.remove('active'));
-        questionCountSelect.value = 'all';
-    } else {
-        updateLevelButtons(currentLevel);
-    }
-    
-    updateReviewButtonText();
-    resetAndStart();
-});
-
+// **音声再生ボタンの処理を修正**
 playAudioBtn.addEventListener('click', () => {
     if (synth.speaking) {
         synth.cancel();
@@ -849,14 +853,21 @@ playAudioBtn.addEventListener('click', () => {
     if (wordToSpeak && wordToSpeak !== "--- 単語 ---") {
         const utterance = new SpeechSynthesisUtterance(wordToSpeak);
         
-        if (usEnglishVoice) {
-            utterance.voice = usEnglishVoice;
-            utterance.lang = usEnglishVoice.lang;
+        // 優先する音声があればそれを設定
+        if (preferredEnglishVoice) {
+            utterance.voice = preferredEnglishVoice;
+            utterance.lang = preferredEnglishVoice.lang;
         } else {
+            // 見つからなければデフォルトでen-US
             utterance.lang = 'en-US';
         }
 
-        utterance.rate = 0.9;
+        // **速度とピッチを調整し、不自然さを軽減**
+        // 速度を少し上げる（速すぎる場合は0.8に戻すなど調整可能）
+        utterance.rate = 1.0; 
+        // ピッチを標準（1.0）より少し低く/高くして調整（ロボット感を減らす）
+        utterance.pitch = 1.1; 
+
         synth.speak(utterance);
     }
 });
@@ -869,4 +880,6 @@ function initializeApp() {
     saveReviewList();
     updateReviewButtonText();
     resetAndStart();
+    // 音声初期化が非同期の場合があるため、ここでも呼び出しを保持
+    initializeSpeechSynthesis(); 
 }
