@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英単語学習アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="settings-and-mode">
+            <div class="setting-group">
+                <label for="questionCount">出題数:</label>
+                <select id="questionCount">
+                    <option value="10" selected>10問</option>
+                    <option value="20">20問</option>
+                    <option value="30">30問</option>
+                    <option value="all">全問</option>
+                </select>
+            </div>
+            
+            <div class="mode-controls">
+                <button id="toggleReviewModeBtn" class="mode-btn" data-mode="normal">
+                    📚 復習モード (0問)
+                </button>
+                <button id="showReviewListBtn" class="mode-btn">
+                    📋 復習リスト管理
+                </button>
+                <button id="showAllWordsListBtn" class="mode-btn">
+                    📖 全単語リスト表示
+                </button>
+            </div>
+        </div>
+
+        <div class="level-selector">
+            <button class="level-btn active" data-level="初級">初級</button>
+            <button class="level-btn" data-level="中級">中級</button>
+            <button class="level-btn" data-level="上級">上級</button>
+        </div>
+
+        <div class="word-card">
+            <p id="progressDisplay" class="level-tag">進捗: 0/10</p>
+            <div class="word-and-pronunciation">
+                <h2 id="wordDisplay">--- 単語 ---</h2>
+                <button id="playAudioBtn" aria-label="発音を再生">🔊</button>
+            </div>
+            <p id="pronunciationDisplay" class="pronunciation-text">--- 発音記号 ---</p>
+            <p id="levelDisplay" class="level-tag">難易度: 初級</p>
+            
+            <div class="details">
+                <p id="meaningDisplay">--- 意味 ---</p>
+                <blockquote id="exampleDisplay">--- 例文 ---</blockquote>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="main-controls">
+                <button id="showAnswerBtn">答えを表示</button>
+                <button id="nextWordBtn">次の単語へ</button>
+            </div>
+
+            <div class="evaluation-buttons hidden">
+                <button id="markCorrectBtn" class="eval-btn correct">✅ 覚えた (次へ)</button>
+                <button id="markIncorrectBtn" class="eval-btn incorrect">❌ 復習する (次へ)</button>
+            </div>
+
+            <button id="addToReviewBtn" class="mode-btn">⭐ 復習リストに手動で追加</button>
+        </div>
+    </div>
+
+    <div id="reviewListModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn review-close-btn">&times;</span>
+            <h2>復習リストの単語一覧と管理</h2>
+            <input type="text" id="reviewSearchInput" placeholder="単語を検索..." class="search-input">
+            <div id="reviewListContainer" class="review-list-container">
+                </div>
+        </div>
+    </div>
+    
+    <div id="allWordsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn all-words-close-btn">&times;</span>
+            <h2>全単語リスト</h2>
+            
+            <div class="all-words-level-selector">
+                <button class="all-words-level-btn active" data-level="初級">初級</button>
+                <button class="all-words-level-btn" data-level="中級">中級</button>
+                <button class="all-words-level-btn" data-level="上級">上級</button>
+            </div>
+            
+            <input type="text" id="allWordsSearchInput" placeholder="リストから単語を検索..." class="search-input">
+            <div id="allWordsListContainer" class="all-words-list-container">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
